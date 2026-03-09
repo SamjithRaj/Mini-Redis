@@ -1,11 +1,14 @@
-#include<bits/stdc++.h> 
-class Database{
-    private:
-        unordered_map<string, string> db;
+    #include<string>
+    #include<unordered_map>
+    #include<optional>
+    
+    class Database{
+        private:
+            std::unordered_map<std::string, std::string> db;
 
-    public:
-        void set(string key, string value);
-        string get(string key);
-        bool del(string key);
-        bool exists(string key);
-}
+        public:
+            void set(const std::string& key, const std::string& value);
+            std::optional<std::string> get(const std::string& key);
+            bool del(const std::string& key);
+            bool exists(const std::string& key);
+    };
